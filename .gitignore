@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & scratch
+*.log
+*.tmp
+
+# Datasets, prepared data, training runs and model weights
+# (never committed — see README for how to fetch/regenerate)
+data_raw/
+data_prepared/
+data/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.joblib

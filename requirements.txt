@@ -1,0 +1,16 @@
+# Deepfake detector — dependencies (Windows + Linux)
+#
+# torch / torchvision: create a fresh venv and install these requirements
+# into it. For GPU training, install the CUDA build of torch first from
+# https://pytorch.org/get-started/locally/.
+torch>=2.4
+torchvision>=0.19
+facenet-pytorch>=2.5.3    # MTCNN face detector (prep + demo); code falls back to OpenCV Haar without it
+gradio>=4.44              # demo UI (app.py)
+scikit-learn>=1.5         # ROC-AUC, confusion matrix, classification report (+ joblib for the Phase 2 head)
+transformers>=4.44        # Phase 2 only: CLIP ViT-B/32 encoder + processor
+opencv-python>=4.10       # Haar fallback detector + Grad-CAM colormap
+Pillow>=10.4              # image loading / JPEG augmentation
+numpy>=2.0
+# download_data.py needs nothing extra: it talks to Hugging Face over
+# plain HTTPS using only the standard library.
