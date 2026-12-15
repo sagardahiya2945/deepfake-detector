@@ -1,0 +1,28 @@
+{
+  "checkpoint": "/kaggle/input/notebooks/sagardahiya2945/deepfake-detector-v1/runs/b0_v1/best.pt",
+  "split": "test",
+  "n_images": 5829,
+  "accuracy": 0.9921,
+  "roc_auc": 0.9995,
+  "confusion_matrix_fake_positive_form": {
+    "real_as_real": 2816,
+    "real_as_fake": 29,
+    "fake_as_real": 17,
+    "fake_as_fake": 2967
+  },
+  "per_class": {
+    "real": {
+      "precision": 0.994,
+      "recall": 0.9898,
+      "f1": 0.9919,
+      "support": 2845
+    },
+    "fake": {
+      "precision": 0.9903,
+      "recall": 0.9943,
+      "f1": 0.9923,
+      "support": 2984
+    }
+  },
+  "per_manipulation": {}
+}
